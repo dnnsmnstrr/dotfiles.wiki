@@ -1,6 +1,7 @@
-## Stucture
-- Main QuickStrip folders held in _All Apps_ section, same for general named triggers
-- Non-dependent gestures & shortcuts go into the _HydroGestures_ preset
+## Overall Preset Structure
+- When possible, triggers are to be grouped together
+- Main QuickStrip folders held in _All Apps_ section, same for globally usable named triggers
+- Independent gestures & shortcuts go into the _HydroGestures_ preset
 
 ## Touch Bar Positioning
 Only the QuickStrip and buttons for system settings, status and notifications are pinned to the right.
