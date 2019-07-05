@@ -1,0 +1,1 @@
+Dotfiles are the hidden files in your home folder that are used to configure all kinds of things on your mac. This repository includes my personal setup, with various installation scripts and setup configurations. With these files, I can quickly restore my favorite settings and applications when I move to a new computer.
