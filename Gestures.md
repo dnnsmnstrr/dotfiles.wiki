@@ -6,7 +6,7 @@
 Hold shift for more granular control
 
 # Trackpad
-* Rotate
+* Rotate fingers like a knob for volume control
    * Command for Brightness
    * Option for Keyboard Illumination
    * Shift for granular control
