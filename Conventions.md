@@ -1,15 +1,18 @@
 ## Overall Preset Structure
 - When possible, triggers are to be grouped together
-- Main QuickStrip folders held in _All Apps_ section, same for globally usable named triggers
-- Independent gestures & shortcuts go into the _HydroGestures_ preset
+- Keep named triggers in the _All Apps_ section when possible
+- Gestures & shortcuts go into the _HydroGestures_ preset
+
+## Buttons
+Every Button should have at least one function, preferably two. Tapping should call the more immediate actions like play/pause, whereas long Holding should do things like opening/closing groups or apps. An exception is the QuickStrip, which quickly lets you toggle between the main groups.
 
 ## Touch Bar Positioning
-Only the QuickStrip and buttons for system settings, status and notifications are pinned to the right.
+Only the QuickStrip, status and notification widgets are pinned to the right.
 App specific content should mainly stay in the center, aside from static shortcut buttons, which can be pinned to the left, beside the escape button, which should always remain at its position all the way to the left.
 
 ##  Named Triggers
-I mostly use named triggers like globally available functions, so whenever possible i create them in the _All Apps_ section, so they're all in one place. Exceptions are triggers that can only be used within one app, then they are created in the other section of that app.
-Since they are functions, the naming convention is lowercase, but spaces are allowed to discern which app or group is targeted and which command is to be executed.
+I mostly use named triggers like globally available functions, so whenever it makes sense, I put them in the _All Apps_ section, so they're all in one place. Exceptions are triggers that can only be used within one app, then they are created in the other section of that app.
+Since they are functions, the naming convention is lowercase, but spaces are allowed to discern which app or group is targeted and which command is to be executed. With simple and natural language, the trigger names are easier to remember and can therefore be used more quickly, for instance in the 'named trigger console' (fn + space)
 Examples:
 - `play media`
 - `open spotify`
