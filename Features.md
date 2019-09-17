@@ -6,3 +6,4 @@
 ## AquaKey (fn)
 * fn + Arrow Keys to control media playback
 * fn + Space for named trigger console (enter a named trigger to run it)
+![Named Trigger Console](https://github.com/dnnsmnstrr/dotfiles/blob/master/bettertouchtool/HydroTouch/screenshots/console.png)
