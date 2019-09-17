@@ -5,3 +5,4 @@
   * [Conventions](https://github.com/dnnsmnstrr/dotfiles/wiki/Conventions)
   * [Installation](https://github.com/dnnsmnstrr/dotfiles/wiki/Installation)
 ##  [Dotfiles](https://github.com/dnnsmnstrr/dotfiles/wiki/Dotfiles)
+  * [Brew](https://github.com/dnnsmnstrr/dotfiles/wiki/Brewfile)
