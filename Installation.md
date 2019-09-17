@@ -1,4 +1,12 @@
-# Before you do anything: Back up existing presets!!!
-This preset is **BIG**. BTT may crash while importing, so make sure to save any presets you want to keep!
-
-# 1. Download the preset files
+- Download the preset files
+  - Get [AquaTouch](https://community.folivora.ai/t/v3-5-2-aquatouch-updates-and-downloads-thread-no-comments-updates-only/6746/6)
+  - Download [HydroTouch](https://github.com/dnnsmnstrr/dotfiles/releases/tag/v0.1)
+- Import the files into BTT (be careful, large files might cause crashes, though it will usually load if you wait a bit)
+- Make the changes you want
+  - Suggestions:
+    - hide the QuickSchedules (I don't use them enough to warrant them taking up space)
+    - add status widgets instead
+    - decide which Touch Bar Gestures you want to use, disable unused ones
+    - only enable notification badges for apps you use
+    - update the Spotify replacement
+![Spotify](https://github.com/dnnsmnstrr/dotfiles/blob/master/bettertouchtool/HydroTouch/screenshots/Spotify.png)
