@@ -1,0 +1,1 @@
+The [Brewfile](https://github.com/dnnsmnstrr/dotfiles/blob/master/Brewfile) reflects my currently installed applications
