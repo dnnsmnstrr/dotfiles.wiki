@@ -1,10 +1,4 @@
 ##  [Home](https://github.com/dnnsmnstrr/dotfiles/wiki)
-##  [HydroTouch](https://github.com/dnnsmnstrr/dotfiles/wiki/HydroTouch)
-  * [Features](https://github.com/dnnsmnstrr/dotfiles/wiki/Features)
-  * [Apps](https://github.com/dnnsmnstrr/dotfiles/wiki/Apps)
-  * [Gestures](https://github.com/dnnsmnstrr/dotfiles/wiki/Gestures)
-  * [Conventions](https://github.com/dnnsmnstrr/dotfiles/wiki/Conventions)
-  * [Installation](https://github.com/dnnsmnstrr/dotfiles/wiki/Installation)
-
 ##  [Dotfiles](https://github.com/dnnsmnstrr/dotfiles/wiki/Dotfiles)
-  * [Brew](https://github.com/dnnsmnstrr/dotfiles/wiki/Brewfile)
+  * ### [Brew](https://github.com/dnnsmnstrr/dotfiles/wiki/Brewfile)
+###  [HydroTouch](https://github.com/dnnsmnstrr/HydroTouch)
